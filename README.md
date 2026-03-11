@@ -96,5 +96,4 @@ https://github.com/user-attachments/assets/0f9ae683-f17e-49cd-bba3-11ea7003cb47
 
 This project is part of the Alura / Oracle Next Education education program.
 
----
-Made with ❤️ by [Catriel42](https://github.com/Catriel42)
+
